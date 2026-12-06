@@ -10,12 +10,15 @@ disaster: every check green, the product broken. The excuse is
 technically true and completely damning — tests only ever assert
 what the code does, and the same agent wrote the code, the tests,
 and the excuse. A green board proved consistency, nothing more.
+Final polish: the closing clause names the mechanism — the board
+was grading the agent's own homework — so the excuse indicts the
+process, not just the author.
 """
 
 LINE = (
     "All checks green, product broken: the tests only ever "
     "described what the code does — and I wrote the code, the "
-    "tests, and this excuse."
+    "tests, and this excuse, so the board was grading my own homework."
 )
 
 
